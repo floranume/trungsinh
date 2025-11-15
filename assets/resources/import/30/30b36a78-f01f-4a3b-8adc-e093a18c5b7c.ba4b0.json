@@ -1,0 +1,2383 @@
+{
+  "__type__": "cc.JsonAsset",
+  "_name": "zhj",
+  "json": {
+    "skip": "Bỏ qua",
+    "JiangLi": "Phần thưởng",
+    "watch": "Xem",
+    "double": "Nhận gấp đôi",
+    "giveUp": "Từ bỏ",
+    "popup_Tittle": "Gợi ý",
+    "popup_OK": "Xác nhận",
+    "popup_Yes": "是",
+    "popup_No": "否",
+    "Video_No": "Chưa nhận được quảng cáo, vui lòng thử lại sau",
+    "CloseTXT": "Nhấn vào vùng trống để đóng",
+    "Video_Recharge": "Xem một video quảng cáo để nhận miễn phí phần thưởng sau ",
+    "Gem_Recharge": "Xem một quảng cáo video để nhận miễn phí %s viên ngọc\n\nSố lần còn lại hôm nay: %s lần ",
+    "MaxvideoGem": "Số lần nhận đá quý từ quảng cáo mỗi ngày là 10 lần, hôm nay bạn đã sử dụng hết lượt.\nNgày mai sẽ có cơ hội nhận lại!",
+    "Cash_Recharge": "Xem một quảng cáo video để nhận miễn phí %s tiền mặt\n\nSố lần còn lại hôm nay: %s lần",
+    "MaxvideoCash": "Số lần nhận tiền quảng cáo mỗi ngày là 10 lần, hôm nay bạn đã sử dụng hết số lần này.\nNgày mai sẽ có cơ hội nhận lại!",
+    "material_Recharge": "Xem một video quảng cáo để nhận miễn phí 3 vật liệu nâng cấp ",
+    "physical_Recharge": "Xem một quảng cáo video để nhận miễn phí %s điểm thể lực",
+    "Video_double": "Xem một quảng cáo video để nhận phần thưởng kép, đừng bỏ lỡ nhé!!!",
+    "popup_LQXG": "Chúc mừng bạn đã nhận thưởng thành công!",
+    "machiningMaterial_No": "Nguyên liệu chế tạo không đủ!",
+    "Public_CKRLBU1": "Kho chứa không đủ dung lượng!",
+    "MainRoomLevel_No": "Cấp độ phòng chính không đủ!",
+    "Cash_isUp": "Không đủ tiền mặt, bạn có muốn nhận không?",
+    "Gem_isUp": "Không đủ đá quý, có muốn nhận không?",
+    "material_isUp": "Nguyên liệu nâng cấp không đủ, có muốn lấy không?",
+    "Public_CKRLBU2": "Dung lượng kho không đủ, bạn có muốn nâng cấp kho không?",
+    "unlockLevel": "Mở khóa cấp phòng chính%s",
+    "Purchase": "Mua",
+    "build": "Xây dựng",
+    "upgrade": "Nâng cấp",
+    "MaxLevel": "Cấp độ đã đạt tối đa",
+    "ImmediateMaturity": "Chín ngay lập tức",
+    "buildfarming": "Phần %s ruộng canh tác",
+    "buildorchard": "Vườn cây ăn quả %s",
+    "buildflowers": "Khu vườn %s",
+    "buildfish": "%s sản phẩm thủy sản thứ",
+    "buildfarm0": "Trang trại gà mái",
+    "buildfarm1": "Trang trại bò sữa",
+    "buildfarm2": "Trang trại nuôi heo",
+    "buildfarm3": "Trang trại gà thịt",
+    "buildfarm4": "Trang trại nuôi cừu",
+    "buildfarm5": "Trang trại nuôi ong",
+    "UI_Tittle1": "Cài đặt",
+    "UI_Tittle2": "Điểm danh",
+    "UI_Tittle3": "Xây dựng",
+    "UI_Tittle4": "Ra ngoài",
+    "UI_Tittle5": "Thành tựu",
+    "UI_Tittle6": "Nhiệm vụ",
+    "InputNumber": "Vui lòng nhập số hợp lệ",
+    "Chú thích↓↓↓↓↓↓ Nuôi dưỡng thuỷ sản": "↓↓↓↓↓↓",
+    "Farm": {
+      "TITTLE": "Nuôi trồng",
+      "TITTLE2": "Thủy sản",
+      "Harvest": "----- Thu hoạch -----",
+      "ExpendCash": "----- Tiêu tiền mặt -----",
+      "Feeding": "Nuôi dưỡng",
+      "Receive": "Nhận",
+      "ReceiveVideo": "Nhận gấp đôi",
+      "GetQuantity": "Mỗi lần nuôi trồng có thể nhận được số lượng: %s",
+      "RemainingTime": "Còn lại %s để trưởng thành",
+      "CashInsufficient": "Không đủ tiền, không thể trồng cây",
+      "GetNow": "Nhận ngay"
+    },
+    "Chú thích↓↓↓↓↓↓ Phòng bếp": "↓↓↓↓↓↓",
+    "Kitchen": {
+      "TITTLE": "Nhà bếp",
+      "TITTLE2": "Tạo công thức",
+      "formula": "----- Công thức -----",
+      "SelectItem": "----- Chọn vật phẩm -----",
+      "Vacancy": "Chỗ trống",
+      "Waiting": "Đang chờ",
+      "ClickReceive": "Nhấn để nhận",
+      "ClickTips": "Nhấn vào từng vật phẩm để nhận hoặc",
+      "Onekey": "Nhận tất cả",
+      "OnekeyVideo": "Nhận gấp đôi chỉ với một cú nhấp",
+      "Inventory": "Tồn kho: ",
+      "orderNeed": "Yêu cầu đơn hàng: ",
+      "Processing": "Gia công",
+      "unlockLevel": "Bếp%sMở khóa cấp",
+      "UpTips": "Nâng cấp nhà bếp để sản xuất nhiều loại thức ăn hơn",
+      "OrderBuy": "Vui lòng mua theo thứ tự",
+      "PosTips": "Vị trí gia công đã đầy",
+      "Incomplete": "Gia công chưa hoàn thành",
+      "Level": "Cấp độ bếp: %s"
+    },
+    "Chú thích↓↓↓↓↓↓ Chủ phòng": "↓↓↓↓↓↓",
+    "MainRoom": {
+      "TITTLE": "Phòng chính",
+      "UpTips": "Nâng cấp nhà chính để mở khóa thêm nhiều tính năng.",
+      "nextUnlock": "Mở khóa tính năng cấp tiếp theo",
+      "UpMaterial": "Nguyên liệu cần để nâng cấp",
+      "farming": "Phần %s cày ruộng",
+      "orchard": "Khu vườn trái cây %s",
+      "flowers": "Khu vườn %s",
+      "fish": "Thủy sản thứ %s",
+      "freightStation": "Trạm vận chuyển hàng hóa cấp %s",
+      "transitStation": "Trạm xe buýt cấp %s",
+      "kitchen": "%sBếp cấp",
+      "canteen": "Cửa hàng tiện lợi cấp %s",
+      "deliverGoods": "Trung tâm logistics cấp %s",
+      "rarbageStation": "Trạm rác cấp %s",
+      "messHallStation": "Căn tin cấp %s",
+      "farm1": "Trang trại gà mái",
+      "farm2": "Trang trại bò sữa",
+      "farm3": "Trang trại nuôi heo",
+      "farm4": "Trang trại nuôi gà",
+      "farm5": "Trang trại nuôi cừu",
+      "farm6": "Trang trại nuôi ong"
+    },
+    "Chú thích↓↓↓↓↓↓ Nhà kho": "↓↓↓↓↓↓",
+    "StorageRoom": {
+      "TITTLE": "Kho",
+      "Level": "Cấp độ kho chứa:%s",
+      "Sell": "Bán",
+      "doubleSell": "Bán gấp đôi",
+      "UpTips": "Nâng cấp kho để có thêm dung lượng.",
+      "attribute1": "Dung lượng kho:%s",
+      "attribute11": " (Cấp tiếp theo:%s)",
+      "xxxx": ""
+    },
+    "Chú thích↓↓↓↓↓↓ Quầy bán quà vặt": "↓↓↓↓↓↓",
+    "Canteen": {
+      "TITTLE": "Quầy bán hàng",
+      "KuCun": "Kho hàng",
+      "Income": "Nhận phần thưởng",
+      "IncomeDouble": "Nhận lợi ích gấp đôi",
+      "Level": "Cấp độ cửa hàng nhỏ:%s",
+      "unlockLevel": "Cửa hàng nhỏ%s cấp độ mở khóa",
+      "sort0": "Hàng tươi sống",
+      "sort1": "Văn phòng phẩm",
+      "sort2": "Thực phẩm",
+      "sort3": "Cuộc sống",
+      "UpTips": "Nâng cấp cửa hàng nhỏ để tăng cường chức năng của cửa hàng.",
+      "UpTips1": "Kéo vật phẩm từ kho hàng bên dưới lên cửa hàng nhỏ phía trên để hoàn thành việc nhập hàng.",
+      "attribute_1": "Số lượng mua: %s chiếc",
+      "attribute_11": " (Cấp tiếp theo: %s vật phẩm)",
+      "attribute_2": "Thu nhập tăng:%s%",
+      "attribute_22": " (Cấp tiếp theo:%s%)",
+      "attribute_3": "Thời gian chờ: %s giây",
+      "attribute_33": " (Cấp tiếp theo: %s giây)",
+      "xxxx": ""
+    },
+    "Chú thích↓↓↓↓↓↓ Kiến tạo Cửa hàng": "↓↓↓↓↓↓",
+    "buildShop": {
+      "sort0": "Phương tiện ra ngoài",
+      "sort1": "Xe chở hàng",
+      "sort2": "Trang trí",
+      "sort3": "Chủ đề",
+      "sort4": "Bàn ăn",
+      "sort5": "Thú cưng",
+      "Theme0": "Mặt đất",
+      "Theme1": "Bức tường bao",
+      "Theme2": "Hàng rào",
+      "Theme3": "Đường cao tốc",
+      "Decoration0": "Ghế dài",
+      "Decoration1": "Cây cảnh",
+      "Decoration2": "Đồ chơi",
+      "Decoration3": "Hoa",
+      "Decoration4": "Bàn cờ",
+      "Decoration5": "Hồ nước",
+      "Buy": "Mua",
+      "YesBuy": "Đã mua",
+      "Used": "Sử dụng",
+      "inUse": "Đang sử dụng",
+      "Unlock": "Nhà ăn chưa được xây dựng",
+      "cat": {
+        "_Name": "Mèo hoa lớn",
+        "_Describe": "Một chú mèo dễ thương, mang lại niềm vui vô tận cho ông Vương!"
+      },
+      "dog": {
+        "_Name": "Chó Vàng Lớn",
+        "_Describe": "Người bảo vệ trung thành của ông Vương!"
+      },
+      "parrot": {
+        "_Name": "Vẹt",
+        "_Describe": "Một con chim lắm lời, thích bắt chước người nói chuyện!"
+      },
+      "xx": "xx"
+    },
+    "Chú thích↓↓↓↓↓↓ Nhà ăn Cái bàn": "↓↓↓↓↓↓",
+    "MessHallStatio": {
+      "TITTLE": "Căng tin",
+      "TITTLE2": "Tạo công thức",
+      "idle": "Rảnh rỗi",
+      "surplus": "Còn lại:%s",
+      "formula": "------ Công thức ------",
+      "SelectItem": "------ Chọn vật phẩm ------",
+      "Processing": "Gia công",
+      "unlockLevel": "Căng tin%sMở khóa cấp",
+      "OrderBuy": "Vui lòng mua theo thứ tự",
+      "output": "Sản phẩm:%s",
+      "Level": "Cấp độ căng tin: %s",
+      "Income": "Nhận phần thưởng",
+      "IncomeDouble": "Nhận lợi ích gấp đôi",
+      "category0": "Món chính",
+      "category1": "Món ăn nguội",
+      "category2": "Món nóng",
+      "category3": "Canh súp",
+      "attribute1": "Phí chỗ ngồi: ",
+      "attribute2": "Số lượng đặt món: ",
+      "attribute3": "Thời gian ăn cơm: ",
+      "attribute4": "Thời gian chờ: ",
+      "Tips": "Chế biến món ngon, đón tiếp khách",
+      "attribute_1": "Thời gian chế tạo: %s giây",
+      "attribute_11": " (Cấp tiếp theo: %s giây)",
+      "attribute_2": "Thu nhập tăng:%s%",
+      "attribute_22": " (Cấp tiếp theo:%s%)",
+      "table0": {
+        "_Name": "Bàn ăn gỗ thô sơ",
+        "_Describe": "Hai thằng gỗ mục này làm, tạm tạm vậy."
+      },
+      "table1": {
+        "_Name": "Chiếc bàn ăn gỗ cũ kỹ",
+        "_Describe": "Đây đúng là đồ cổ rồi"
+      },
+      "table2": {
+        "_Name": "Bàn ăn bằng tre đơn giản",
+        "_Describe": "Lấy cây tre trong rừng tạm làm một cái"
+      },
+      "table3": {
+        "_Name": "Bàn ăn bằng tre mới tinh",
+        "_Describe": "Cây tre mới, bàn mới!"
+      },
+      "table4": {
+        "_Name": "Bàn ăn bằng tre chất lượng cao",
+        "_Describe": "Được làm thủ công bởi những thợ lành nghề"
+      },
+      "table5": {
+        "_Name": "Bàn ăn bằng gỗ đơn giản",
+        "_Describe": "Cách làm đơn giản, thực tế, sử dụng tiện lợi hơn cả tre."
+      },
+      "table6": {
+        "_Name": "Chiếc bàn ăn bằng gỗ mới tinh",
+        "_Describe": "Gỗ mới, bàn ăn mới"
+      },
+      "table7": {
+        "_Name": "Bàn ăn bằng gỗ chất lượng cao",
+        "_Describe": "Tác phẩm tinh tế của thợ mộc già!"
+      },
+      "table8": {
+        "_Name": "Bàn ăn phong cách Trung Hoa mới tinh",
+        "_Describe": "Khắc lên những hoa văn đẹp mắt!"
+      },
+      "table9": {
+        "_Name": "Bàn ăn kiểu Trung cao cấp",
+        "_Describe": "Chất lượng cao, đẹp mắt, khách hàng nhìn thấy cũng thích"
+      }
+    },
+    "Chú thích↓↓↓↓↓↓ Vận chuyển hàng hóa đứng Xe chuyển vận": "↓↓↓↓↓↓",
+    "transportCar": {
+      "TITTLE": "Trạm vận chuyển hàng hóa",
+      "loading": "Tải",
+      "reach": "Đến ngay lập tức",
+      "income": "Thu nhập",
+      "time": "Thời gian còn lại",
+      "reachtime": "Thời gian đến",
+      "car": "Xe tải",
+      "Delivery": "Giao hàng",
+      "charge": "Thu thập",
+      "chargeDouble": "Thu phí gấp đôi",
+      "change": "Thay đổi xe tải",
+      "Up": "Nâng cấp trạm vận chuyển hàng hóa",
+      "Tips": "Nâng cấp trạm vận chuyển và xe tải để tăng hiệu quả giao hàng",
+      "timeTips": "Đơn hàng tiếp theo sẽ đến sau %s",
+      "Describe": "------ Chi tiết đơn hàng ------",
+      "Tips1": "Chưa chất hàng: ",
+      "attribute1": "Số lượng tải: ",
+      "attribute2": "Thời gian giao hàng: ",
+      "attribute_1": "Thu nhập tăng:%s%",
+      "attribute_11": " (Cấp tiếp theo:%s%)",
+      "attribute_2": "Số lượng đơn hàng: %s cái",
+      "attribute_22": " (Cấp tiếp theo: %s cái)",
+      "attribute_3": "Chu kỳ đơn hàng: %s giây",
+      "attribute_33": " (Cấp tiếp theo: %s giây)",
+      "Car0": {
+        "_Name": "Xe tải nhỏ",
+        "_Describe": "Cũng tạm chấp nhận được để vận chuyển hàng hóa"
+      },
+      "Car1": {
+        "_Name": "Xe tải cỡ vừa và nhỏ",
+        "_Describe": "Có thể vận chuyển một lượng hàng hóa nhỏ"
+      },
+      "Car2": {
+        "_Name": "Xe tải cỡ trung",
+        "_Describe": "Cũng tạm đủ để vận chuyển thêm hàng hóa"
+      },
+      "Car3": {
+        "_Name": "Xe tải cỡ vừa và lớn",
+        "_Describe": "Đạt chuẩn rồi!Đúng là xe tải chất lượng"
+      },
+      "Car4": {
+        "_Name": "Xe tải cỡ lớn",
+        "_Describe": "Có thể vận chuyển một lượng lớn hàng hóa!"
+      },
+      "Car5": {
+        "_Name": "Xe tải hạng nặng",
+        "_Describe": "Chiếc xe này vận chuyển một lần bằng hai lần trước đó"
+      }
+    },
+    "Chú thích↓↓↓↓↓↓ Hậu cần trung tâm": "↓↓↓↓↓↓",
+    "logistics": {
+      "TITTLE": "Trung tâm logistics",
+      "receive": "Nhận",
+      "receiveDouble": "Nhận gấp đôi",
+      "receiveOK": "Đã nhận",
+      "arrive": "Đến nơi ngay lập tức",
+      "load": "Tải",
+      "stock": "Kho hàng",
+      "refresh": "Làm mới",
+      "sendOut": "Giao hàng",
+      "Level": "Cấp độ trung tâm logistics:%s",
+      "MountFailed": "Tải không thành công, số lượng vật phẩm không đủ",
+      "NotClaimed": "Gửi thất bại, phần thưởng chưa nhận",
+      "giveupReward": "Đơn hàng chưa hoàn tất xếp hàng, có muốn từ bỏ phần thưởng và gửi ngay không?",
+      "Tips": "Hoàn thành tải xong, có thể nhận phần thưởng bổ sung",
+      "Tips2": "Hoàn thành đơn hàng để nhận phần thưởng cực lớn, cấp độ càng cao phần thưởng càng hấp dẫn",
+      "TipsTime": "Cách thời gian xe vận chuyển tiếp theo đến trạm còn lại:%s",
+      "unlockLevel": "%s Mở khóa Trung tâm Logistics cấp",
+      "receiveRewards": "---- Hoàn thành tất cả đơn hàng, có thể nhận phần thưởng ----",
+      "attribute1": "Chu kỳ xe tải: %s giây",
+      "attribute11": " (Cấp tiếp theo: %s giây)",
+      "attribute2": "Thu nhập tăng:%s%",
+      "attribute22": " (Cấp tiếp theo:%s%)",
+      "xxxx": ""
+    },
+    "Chú thích↓↓↓↓↓↓ Trạm xe buýt": "↓↓↓↓↓↓",
+    "transitStation": {
+      "TITTLE": "Trạm xe buýt",
+      "Tips": "Khách hàng đi xe buýt đến đây",
+      "Tips2": "Đầu tiên cần kiến tạo trạm xe buýt(Khách nhân đến nguyên),Bạn có muốn xây dựng ngay không",
+      "attribute1": "Chu kỳ tần số: %s giây",
+      "attribute11": " (Cấp tiếp theo: %s giây)",
+      "attribute2": "Số lượng hành khách: %s người",
+      "attribute22": " (Cấp tiếp theo: %s vị)",
+      "xxxx": ""
+    },
+    "Chú thích↓↓↓↓↓↓ Bãi rác": "↓↓↓↓↓↓",
+    "rarbageStation": {
+      "TITTLE": "Trạm rác",
+      "capacity": "Dung lượng:%s/%s",
+      "sort0": "Rác thải thực phẩm",
+      "sort1": "Rác thải khác",
+      "sort2": "Thu gom rác",
+      "sort3": "Rác thải có hại",
+      "rewardTips": "Thùng đã đầy, nhanh đi nhận phần thưởng",
+      "gain": "%ssau khi nhận được",
+      "exchange": "Đổi",
+      "offHand": "Nhận ngay",
+      "unlockLevel": "%s Mở khóa trạm rác cấp",
+      "Level": "Cấp độ trạm rác:%s",
+      "Tips": "Nhấn liên tiếp hai lần vào cùng một vật phẩm để bỏ nó vào thùng rác tương ứng",
+      "Tips2": "Nhặt thất bại, bãi rác đã đầy",
+      "Tips3": "Nâng cấp trạm rác, mở khóa thêm ô, tăng hiệu quả tái chế",
+      "attribute1": "Dung lượng rác: %s cái",
+      "attribute11": " (Cấp tiếp theo: %s cái)",
+      "attribute2": "Thu nhập tăng:%s%",
+      "attribute22": " (Cấp tiếp theo:%s%)",
+      "xxxx": ""
+    },
+    "Chú thích↓↓↓↓↓↓ Ra ngoài đi chợ": "↓↓↓↓↓↓",
+    "goOut": {
+      "TITTLE": "Đi chợ",
+      "TITTLE2": "Kho xe",
+      "capacity": "Dung lượng:%s/%s",
+      "capacity2": "Dung lượng:",
+      "add": "Tăng lợi nhuận:",
+      "replace": "Thay đổi",
+      "refresh": "Làm mới",
+      "setOut": "Khởi hành",
+      "Shopping": "Đi dạo phố",
+      "inventory": "Hàng tồn kho",
+      "goHome": "Về nhà",
+      "trade": "Giao dịch",
+      "doubleTrade": "Giao dịch nhân đôi",
+      "dislike": "Không có sản phẩm yêu thích:",
+      "leave": "Rời khỏi",
+      "tittle2": "---- Các vật phẩm cần thiết cho thị trường lần này ----",
+      "tittle3": "---- Mang về các vật phẩm sau ----",
+      "unloading": "Dỡ hàng",
+      "collectionDouble": "Thu phí gấp đôi",
+      "Tips": "Ra ngoài có thể mua sắm các mặt hàng cần thiết cho cửa hàng tạp hóa, cũng như các vật phẩm hiếm, đồng thời hoàn thành các giao dịch siêu hời.",
+      "NpcName0": "Thị trường văn phòng phẩm",
+      "NpcName1": "Bán buôn thực phẩm",
+      "NpcName2": "Hàng tiêu dùng hàng ngày",
+      "NpcName3": "Ông lão chạy núi",
+      "NpcName4_0": "Thợ khoan lão tam",
+      "NpcName4_1": "Shipper giao hàng",
+      "NpcName4_2": "Bà Vương",
+      "NpcName4_3": "Bạn Hoa",
+      "Purchase0": "Vật phẩm hiếm",
+      "Purchase1": "Vật phẩm khác",
+      "WenAn0": "Văn phòng phẩm cao cấp giảm giá, trẻ dùng sẽ đạt điểm tuyệt đối!",
+      "WenAn1": "Các loại đồ ăn vặt mới về, thử trước rồi mua sau nhé!",
+      "WenAn2": "Hàng tiêu dùng hàng ngày giảm giá mạnh, dù không mua cũng phải xem qua nhé!",
+      "WenAn3": "Tháng trước tôi đã tìm thấy vài món đồ hay trong rừng, đừng bỏ lỡ cơ hội tốt nhé!",
+      "WenAn4": "Tôi cần những món đồ sau, bác có thể bớt chút giá được không?",
+      "Car0": {
+        "_Name": "Xe đạp",
+        "_Describe": "Chỉ có trong thùng xe mới nhét được vài thứ."
+      },
+      "Car1": {
+        "_Name": "Xe điện",
+        "_Describe": "Mặc dù ít vận may, nhưng không tốn sức nữa rồi"
+      },
+      "Car2": {
+        "_Name": "Xe đạp ba bánh",
+        "_Describe": "Mặc dù vận may nhiều, nhưng chiếc xe này thật mệt mỏi quá."
+      },
+      "Car3": {
+        "_Name": "Xe điện ba bánh",
+        "_Describe": "Chơi nhiều mà không mệt!Được!"
+      },
+      "Car4": {
+        "_Name": "Xe máy",
+        "_Describe": "Cưỡi lên cảm thấy mình trẻ lại 10 tuổi!"
+      },
+      "Car5": {
+        "_Name": "Xe máy cỡ lớn",
+        "_Describe": "Vừa nhanh lại nhiều, phát tài phát lộc!"
+      },
+      "xxxx": ""
+    },
+    "Chú thích↓↓↓↓↓↓ Nhiệm vụ": "↓↓↓↓↓↓",
+    "task": {
+      "TITTLE1": "Nhiệm vụ hàng ngày",
+      "TITTLE2": "Việc cần làm",
+      "TITTLE3": "Nhiệm vụ chính",
+      "reward": "Phần thưởng",
+      "Complete": "Hoàn thành ngay lập tức",
+      "receive": "Nhận phần thưởng",
+      "receive2": "Phần thưởng gấp đôi",
+      "received": "Đã nhận",
+      "Onekey": "Nhận tất cả chỉ với một lần nhấn",
+      "ToComplete": "Đi hoàn thành",
+      "reward2": "---- Phần thưởng ----",
+      "todayReceived": "Phần thưởng hôm nay đã nhận",
+      "Refresh": "Làm mới",
+      "InProgress": "Đang tiến hành",
+      "progress": "Nhiệm vụ đã hoàn thành:%s/%s",
+      "farming1": "Cày ruộng trồng trọt%s%slần",
+      "orchard1": "Trồng cây trong vườn%s%s lần",
+      "flowers1": "Vườn trồng cây%s%slần",
+      "farm1": "Hoàn thành nuôi dưỡng%s%s lần",
+      "fish1": "Hoàn thành thủy sản%s%s lần",
+      "kitchen1": "Chế biến trong bếp%s%slần",
+      "video": "Xem quảng cáo video%s lần",
+      "time": "Thời gian chơi đạt %s phút",
+      "farming": "Trồng cây trồng%s lần",
+      "orchard": "Trồng trái cây%s lần",
+      "flowers": "Trồng hoa%s lần",
+      "farm": "Nuôi gia cầm%slần",
+      "fish": "Nuôi trồng thủy sản%slần",
+      "kitchen": "Chế biến trong bếp%slần",
+      "delivery": "Giao hàng ngoài%s lần",
+      "freight": "Hoàn thành đơn hàng vận chuyển%s lần",
+      "canteen": "Quầy bán hàng tiếp đón khách%sngười",
+      "haveDinner": "Nhân viên phục vụ căng tin%s",
+      "branchLine": "Hoàn thành công việc cần làm%s lần",
+      "gem": "Tiêu hao đá quý%s viên",
+      "exchange": "Đổi rác%s lần",
+      "goOut": "Đi chợ ngoài trời%slần",
+      "messHall": "Chế biến tại căng tin%slần",
+      "collection": "Thu gom rác%s lần",
+      "Task_level": "Phòng chính nâng cấp lên cấp %s",
+      "Task_farming": "Xây dựng %s mảnh ruộng",
+      "Task_farm": "Xây dựng %s trại nuôi",
+      "Task_orchard": "Xây dựng %s vườn cây ăn quả",
+      "Task_fish": "Xây dựng %s khối thủy sản",
+      "Task_flowers": "Xây dựng %s khu vườn",
+      "Task_freightStation": "Trạm vận chuyển hàng hóa nâng cấp lên cấp %s",
+      "Task_transitStation": "Trạm xe buýt nâng cấp lên cấp %s",
+      "Task_kitchen": "Nâng cấp bếp lên cấp %s",
+      "Task_canteen": "Cửa hàng tiện lợi nâng cấp lên cấp %s",
+      "Task_deliverGoods": "Trung tâm logistics nâng cấp lên cấp %s",
+      "Task_rarbageStation": "Trạm rác đã nâng cấp lên cấp %s",
+      "Task_messHallStation": "Căng tin đã được nâng cấp lên cấp %s",
+      "xxxx": ""
+    },
+    "Chú thích↓↓↓↓↓↓ Thành tựu": "↓↓↓↓↓↓",
+    "attainment": {
+      "TITTLE": "Thành tựu",
+      "reward": "Phần thưởng",
+      "receive": "Nhận phần thưởng",
+      "receive2": "Phần thưởng gấp đôi",
+      "received": "Đã nhận",
+      "progress": "Tiến độ:%s/%s",
+      "farming": "Trồng cây trồng%slần",
+      "orchard": "Trồng trái cây%s lần",
+      "farm": "Nuôi gia cầm%slần",
+      "fish": "Nuôi trồng thủy sản%slần",
+      "flowers": "Trồng hoa%s lần",
+      "kitchen": "Chế biến trong bếp%slần",
+      "delivery": "Giao hàng ngoài%s lần",
+      "freight": "Hoàn thành đơn hàng vận chuyển%s lần",
+      "canteen": "Quầy bán hàng tiếp đón khách%sngười",
+      "messHall": "Chế biến tại căng tin%slần",
+      "haveDinner": "Nhân viên phục vụ căng tin%s",
+      "pickUp": "Nhặt rác%s lần",
+      "exchange": "Đổi rác%s lần",
+      "collection": "Thu gom rác%s lần",
+      "goOut": "Đi chợ ngoài trời%slần",
+      "purchase": "Đi chợ mua hàng%s lần",
+      "buy": "Đi chợ mua vật phẩm hiếm%s lần",
+      "sell": "Đi chợ bán đồ%slần",
+      "xxxx": ""
+    },
+    "Chú thích↓↓↓↓↓↓ Đánh dấu": "↓↓↓↓↓↓",
+    "SignIn": {
+      "TITTLE": "Điểm danh",
+      "receive": "Nhận phần thưởng",
+      "receive2": "Phần thưởng gấp đôi",
+      "NotSignedIn": "Chưa hoàn thành",
+      "Day": "Ngày %s"
+    },
+    "Chú thích↓↓↓↓↓↓ Thiết trí": "↓↓↓↓↓↓",
+    "Seting": {
+      "TITTLE": "Cài đặt",
+      "TITTLE2": "---- Cài đặt cơ bản ----",
+      "YuYan": "---- Chọn ngôn ngữ ----",
+      "JianTi": "Tiếng Trung giản thể",
+      "FanTi": "Tiếng Trung phồn thể",
+      "music": "Âm nhạc:",
+      "Sound": "Âm thanh:",
+      "Time": "Tổng thời gian chơi game tích lũy:%s",
+      "Tips": "Khi đổi ngôn ngữ cần khởi động lại game, bạn có muốn đổi ngay bây giờ không?",
+      "xxxx": ""
+    },
+    "Chú thích↓↓↓↓↓↓ Trang trí vật phẩm tên cùng miêu tả": "↓↓↓↓↓↓",
+    "Decoration": {
+      "sort0_0": {
+        "_Name": "Ghế gỗ",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_1": {
+        "_Name": "Ghế tre",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_2": {
+        "_Name": "Ghế tinh tế",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_3": {
+        "_Name": "Ghế ngồi thoải mái",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_4": {
+        "_Name": "Ghế dành cho người lười",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_5": {
+        "_Name": "Ghế cứng",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_6": {
+        "_Name": "Ghế ông già",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_7": {
+        "_Name": "Ghế Thoải Mái",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_8": {
+        "_Name": "Ghế vui vẻ",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_9": {
+        "_Name": "Ghế tựa thần tiên",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_10": {
+        "_Name": "Ghế tựa thoải mái",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_11": {
+        "_Name": "Ghế tựa cho người lười",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_12": {
+        "_Name": "Ghế tựa tinh tế",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_13": {
+        "_Name": "Ghế tựa sang trọng",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_14": {
+        "_Name": "Ghế tựa thư giãn",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_15": {
+        "_Name": "Ghế nằm cho người già",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_16": {
+        "_Name": "Ghế tựa mềm mại",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_17": {
+        "_Name": "Ghế nằm cứng cáp",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_18": {
+        "_Name": "Ghế tựa cho dân công nghệ",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort0_19": {
+        "_Name": "Ghế bành thư giãn cho người già",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_0": {
+        "_Name": "Bể cá vàng",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_1": {
+        "_Name": "Cây cảnh",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_2": {
+        "_Name": "Cây cảnh lá ngọc",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_3": {
+        "_Name": "Cây lựu cảnh",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_4": {
+        "_Name": "Cây cảnh Bồ Đề Đỏ",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_5": {
+        "_Name": "Cây cảnh quýt tròn",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_6": {
+        "_Name": "Cây cảnh khô héo",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_7": {
+        "_Name": "Tiểu cảnh sơn thủy",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_8": {
+        "_Name": "Cây cảnh Long Bách",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_9": {
+        "_Name": "Cây cảnh Tùng La Hán",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_10": {
+        "_Name": "Cây cảnh ngà voi",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_11": {
+        "_Name": "Bể cá đá xanh",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_12": {
+        "_Name": "Bể cá đá cẩm thạch",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_13": {
+        "_Name": "Bể cá đá Yến Đoan",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_14": {
+        "_Name": "Bể cá đá vôi",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_15": {
+        "_Name": "Bể cá đá",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_16": {
+        "_Name": "Bể cá Bạch Thạch",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_17": {
+        "_Name": "Bể cá bằng ngọc bạch ngọc",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_18": {
+        "_Name": "Bể cá men trắng",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort1_19": {
+        "_Name": "Bể cá gốm sứ chạm khắc hoa văn",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_0": {
+        "_Name": "Xe đạp ba bánh trẻ em",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_1": {
+        "_Name": "Ngựa gỗ trẻ em",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_2": {
+        "_Name": "Xích đu",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_3": {
+        "_Name": "Xe trượt scooter",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_4": {
+        "_Name": "Bóng đá",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_5": {
+        "_Name": "Bập bênh",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_6": {
+        "_Name": "Cầu trượt",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_7": {
+        "_Name": "Dù che nắng",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_8": {
+        "_Name": "Giỏ treo ngoài trời",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_9": {
+        "_Name": "Cọc hoa mai",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_10": {
+        "_Name": "Xe đồ chơi con gà con",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_11": {
+        "_Name": "Khinh khí cầu cá ngựa",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_12": {
+        "_Name": "Bóng bay heo con",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_13": {
+        "_Name": "Xe ô tô hoạt hình",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_14": {
+        "_Name": "Xe trượt scooter ba bánh",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_15": {
+        "_Name": "Cầu trượt trẻ em",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_16": {
+        "_Name": "Ván trượt",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_17": {
+        "_Name": "Bóng rổ",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_18": {
+        "_Name": "Tạ tay",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort2_19": {
+        "_Name": "Xe ba bánh nhỏ",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_0": {
+        "_Name": "Cây cảnh hoa mai",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_1": {
+        "_Name": "Chậu hoa tử đằng",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_2": {
+        "_Name": "Chậu hoa mẫu đơn",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_3": {
+        "_Name": "Chậu cây thường xuân",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_4": {
+        "_Name": "Cây lan quân tử trồng trong chậu",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_5": {
+        "_Name": "Chậu hoa dành dành",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_6": {
+        "_Name": "Chậu cây lá chuối",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_7": {
+        "_Name": "Chậu cây Chuông Chuông",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_8": {
+        "_Name": "Chậu xương rồng",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_9": {
+        "_Name": "Chậu hoa cúc",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_10": {
+        "_Name": "Chậu hoa dạ yến thảo",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_11": {
+        "_Name": "Cây cúc chậu thân phồng",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_12": {
+        "_Name": "Chậu cây Cúc Ngàn Đầu",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_13": {
+        "_Name": "Cây bàng cảnh",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_14": {
+        "_Name": "Cây trầu bà lá xẻ trong chậu",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_15": {
+        "_Name": "Cây quất cảnh",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_16": {
+        "_Name": "Chậu hoa hồng",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_17": {
+        "_Name": "Chậu hoa phong lữ",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_18": {
+        "_Name": "Chậu cây cảnh Kỳ La",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort3_19": {
+        "_Name": "Chậu cây xương rồng thùa",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_0": {
+        "_Name": "Bàn cờ",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_1": {
+        "_Name": "Bàn ghế đá",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_2": {
+        "_Name": "Ghế xếp",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_3": {
+        "_Name": "Đá tảng",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_4": {
+        "_Name": "Cột đá nhỏ",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_5": {
+        "_Name": "Cọc đất",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_6": {
+        "_Name": "Cọc đá rêu xanh",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_7": {
+        "_Name": "Đá mài",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_8": {
+        "_Name": "Giỏ",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_9": {
+        "_Name": "Bể nước hoa sen",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_10": {
+        "_Name": "Đá Thái Hồ Đỏ",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_11": {
+        "_Name": "Đá Thái Hồ Hoàng",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_12": {
+        "_Name": "Đá hồ xám",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_13": {
+        "_Name": "Đèn đá tứ phương",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_14": {
+        "_Name": "Đèn đá lục giác",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_15": {
+        "_Name": "Đèn đá hình tròn",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_16": {
+        "_Name": "Đèn đá lục giác",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_17": {
+        "_Name": "Đèn đá Vân Nguyệt",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_18": {
+        "_Name": "Đèn đá hình tháp",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort4_19": {
+        "_Name": "Bàn đá",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_0": {
+        "_Name": "Giếng xi măng",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_1": {
+        "_Name": "Giếng cổ",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_2": {
+        "_Name": "Bể vòi nước",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_3": {
+        "_Name": "Chậu nước - Bàn chà",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_4": {
+        "_Name": "Bịt giếng",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_5": {
+        "_Name": "Ép giếng kiểu cũ",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_6": {
+        "_Name": "Bể nước lớn",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_7": {
+        "_Name": "Máy giặt",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_8": {
+        "_Name": "Hòn non bộ",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_9": {
+        "_Name": "Giếng đơn",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_10": {
+        "_Name": "Hồ núi giả",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_11": {
+        "_Name": "Vặn vòi nước",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_12": {
+        "_Name": "Hồ nước 1",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_13": {
+        "_Name": "Hồ nước 2",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_14": {
+        "_Name": "Hồ nước 3",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_15": {
+        "_Name": "Hồ nước 4",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_16": {
+        "_Name": "Hồ nước 5",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_17": {
+        "_Name": "Hồ nước 6",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_18": {
+        "_Name": "Hồ nước 7",
+        "_Describe": "Trang trí sân vườn của bạn"
+      },
+      "sort5_19": {
+        "_Name": "Vòi nước kiểu cũ",
+        "_Describe": "Trang trí sân vườn của bạn"
+      }
+    },
+    "Chú thích↓↓↓↓↓↓ Chủ đề vật phẩm tên cùng miêu tả": "↓↓↓↓↓↓",
+    "Theme": {
+      "sort0": {
+        "_Name0": "Mặt đất bình thường",
+        "_Name1": "Mặt đất đá đỏ thông thường",
+        "_Name2": "Mặt đất bằng gạch đất thường",
+        "_Name3": "Mặt đất lát đá bình thường",
+        "_Name4": "Mặt đất bằng gạch đá bình thường",
+        "_Name5": "Mặt đất lát đá lớn",
+        "_Name6": "Mặt đất lát đá lớn",
+        "_Name7": "Mặt đất lát gạch đều đặn",
+        "_Name8": "Mặt đất lát gạch đỏ đều tăm tắp",
+        "_Name9": "Mặt đất với hoa văn đều đặn",
+        "_Name10": "Mặt đất lát gạch dài đều tăm tắp",
+        "_Name11": "Mặt đất lát đá mịn gọn gàng",
+        "_Name12": "Mặt sàn gạch xi măng chất lượng cao",
+        "_Name13": "Sàn đá cẩm thạch chất lượng cao",
+        "_Name14": "Mặt đất lát đá chất lượng cao",
+        "_Name15": "Sàn gạch dài chất lượng cao",
+        "_Name16": "Mặt đất hình khối chất lượng cao",
+        "_Name17": "Mặt đất họa tiết tròn chất lượng cao",
+        "_Name18": "Mặt đất đá gạch đỏ chất lượng cao",
+        "_Name19": "Mặt sàn đá lát cao cấp, đều tăm tắp",
+        "_Describe": "Mặt đất của sân vườn cá nhân hóa"
+      },
+      "sort1": {
+        "_Name0": "Bức tường đá thô sơ",
+        "_Name1": "Bức tường gạch đỏ thô sơ",
+        "_Name2": "Bức tường gạch đất thô sơ",
+        "_Name3": "Bức tường gạch xi măng thô sơ",
+        "_Name4": "Bức tường bao kiểu Trung Quốc đơn sơ",
+        "_Name5": "Bức tường bê tông thô sơ",
+        "_Name6": "Bức tường đá gạch vuông vắn",
+        "_Name7": "Bức tường bao kiểu Trung Quốc gọn gàng",
+        "_Name8": "Bức tường bê tông trang trí gọn gàng",
+        "_Name9": "Hàng rào viền hoa văn gọn gàng",
+        "_Name10": "Bức tường bao sóng gợn đều đặn",
+        "_Name11": "Bức tường gạch gỗ gọn gàng",
+        "_Name12": "Bức tường gạch đỏ thẳng tắp",
+        "_Name13": "Tường gạch dài chất lượng cao",
+        "_Name14": "Tường rào gạch xi măng chất lượng cao",
+        "_Name15": "Tường rào dạng sóng chất lượng cao",
+        "_Name16": "Tường rào xi măng chất lượng cao",
+        "_Name17": "Tường đá xây chất lượng cao",
+        "_Name18": "Tường gạch đỏ chất lượng cao",
+        "_Name19": "Tường đá chất lượng cao",
+        "_Describe": "Tường rào sân vườn cá nhân hóa"
+      },
+      "sort2": {
+        "_Name0": "Hàng rào tạm bợ",
+        "_Name1": "Hàng rào đá",
+        "_Name2": "Hàng rào cọc gỗ",
+        "_Name3": "Hàng rào bằng đống rơm",
+        "_Name4": "Hàng rào chậu cây",
+        "_Name5": "Hàng rào hoa",
+        "_Name6": "Hàng rào gạch đỏ",
+        "_Name7": "Hàng rào làm bằng tre",
+        "_Name8": "Hàng rào gỗ chắc chắn",
+        "_Name9": "Hàng rào gỗ chất lượng cao",
+        "_Describe": "Hàng rào xung quanh vùng đất canh tác cá nhân hóa"
+      },
+      "sort3": {
+        "_Name0": "Con đường đất cũ kỹ",
+        "_Name1": "Con đường đá cũ kỹ",
+        "_Name2": "Con đường xi măng cũ kỹ",
+        "_Name3": "Con đường đá thô sơ",
+        "_Name4": "Con đường đá thô sơ",
+        "_Name5": "Con đường lát gạch phẳng phiu",
+        "_Name6": "Con đường đá lát gọn gàng",
+        "_Name7": "Con đường lát đá gọn gàng",
+        "_Name8": "Con đường đá lát gọn gàng",
+        "_Name9": "Con đường lát đá vuông vắn",
+        "_Name10": "Đường đá chất lượng cao",
+        "_Name11": "Đường đá lát chất lượng cao",
+        "_Name12": "Đường đá lát chất lượng cao",
+        "_Name13": "Đường lát đá chất lượng cao",
+        "_Name14": "Đường gạch men chất lượng cao",
+        "_Name15": "Đường gạch dài chất lượng cao",
+        "_Name16": "Đường bê tông vân đá chất lượng cao",
+        "_Name17": "Đường gạch vuông chất lượng cao",
+        "_Name18": "Đường gạch men chất lượng cao, đẹp mắt",
+        "_Name19": "Con đường đá chất lượng cao, đẹp mắt",
+        "_Describe": "Con đường trước cổng sân vườn cá nhân hóa"
+      }
+    },
+    "Chú thích↓↓↓↓↓↓ Tất cả vật phẩm phân loại": "↓↓↓↓↓↓",
+    "itemsort": {
+      "farming": "Cây trồng",
+      "orchard": "Trái cây",
+      "flowers": "Hoa",
+      "farm": "Nuôi trồng",
+      "fish": "Thủy sản",
+      "kitchen": "Gia công",
+      "material": "Nguyên liệu",
+      "stall": "Quầy bán quà vặt(Nhà kho phân loại không biểu hiện)",
+      "rare": "Hiếm",
+      "noodle": "Món mì",
+      "bean": "Sản phẩm từ đậu",
+      "egg": "Chế biến trứng",
+      "meat": "Sản phẩm từ thịt",
+      "oil": "Ép dầu",
+      "milk": "Sản phẩm từ sữa",
+      "sugar": "Sản xuất đường",
+      "sauceVinegar": "Tương giấm",
+      "pickle": "Dưa muối",
+      "snacks": "Đồ ăn vặt",
+      "cake": "Bánh ngọt",
+      "baking": "Nướng bánh",
+      "fruit": "Mứt trái cây",
+      "seafood": "Hải sản",
+      "beverage": "Đồ uống",
+      "makeWine": "Nấu rượu",
+      "Tea": "Trà",
+      "fresh": "Hoa tươi"
+    },
+    "item": {
+      "farming_XiaoMai": {
+        "_Name": "Lúa mì",
+        "_Describe": "Nguyên liệu làm các loại mì và bánh đa dạng, sử dụng với số lượng lớn"
+      },
+      "farming_YuMi": {
+        "_Name": "Ngô",
+        "_Describe": "Ngũ cốc đa dụng rất phổ biến"
+      },
+      "farming_HuLuoBo": {
+        "_Name": "Cà rốt",
+        "_Describe": "Giàu vitamin A!"
+      },
+      "farming_DaoZi": {
+        "_Name": "Lúa",
+        "_Describe": "Cày ruộng giữa trưa nắng, từng hạt đều là mồ hôi công sức"
+      },
+      "farming_DaDou": {
+        "_Name": "Đậu nành",
+        "_Describe": "Lê Hoa Bạch, trồng đậu tương"
+      },
+      "farming_LuoBo": {
+        "_Name": "Củ cải",
+        "_Describe": "Tròn trĩnh dễ thương!Vừa đẹp mắt vừa ngon!"
+      },
+      "farming_DaBaiCai": {
+        "_Name": "Cải thảo",
+        "_Describe": "Một trong bốn loại rau lớn nhất thế giới!"
+      },
+      "farming_TuDou": {
+        "_Name": "Khoai tây",
+        "_Describe": "Trồng khoai tây sâu, trồng gừng nông"
+      },
+      "farming_XiaHongShi": {
+        "_Name": "Cà chua",
+        "_Describe": "Vừa đỏ vừa mềm, thơm ngon ngọt ngào"
+      },
+      "farming_HuangGua": {
+        "_Name": "Dưa leo",
+        "_Describe": "Dưa chuột nhỏ là một báu vật, giảm cân và làm đẹp không thể thiếu"
+      },
+      "farming_LaJiao": {
+        "_Name": "Ớt",
+        "_Describe": "Ớt to, đỏ mọng, nhai vào thật đã miệng!"
+      },
+      "farming_DaSuan": {
+        "_Name": "Tỏi",
+        "_Describe": "Ăn tỏi thường xuyên, vừa khử trùng vừa tốt cho sức khỏe"
+      },
+      "farming_ZhiMa": {
+        "_Name": "Mè",
+        "_Describe": "Chúc bạn phát tài phát lộc, thăng tiến không ngừng!"
+      },
+      "farming_HongShu": {
+        "_Name": "Khoai lang",
+        "_Describe": "Khoai lang cần mẫn cấy mạ, đào khoai dùng xe chở"
+      },
+      "farming_NanGua": {
+        "_Name": "Bí ngô",
+        "_Describe": "Bí ngô thì hái quả, bí đỏ thì hái ngọn"
+      },
+      "farming_GanZhe": {
+        "_Name": "Mía",
+        "_Describe": "Mía thu hoạch—Từng khúc ngọt ngào"
+      },
+      "farming_HuaSheng": {
+        "_Name": "Lạc",
+        "_Describe": "Đầy đặn!Đầy đặn!Đầy đặn!"
+      },
+      "farming_XiGua": {
+        "_Name": "Dưa hấu",
+        "_Describe": "Lá cây xào xạc, nhanh trồng dưa hấu đi!"
+      },
+      "farming_YangCong": {
+        "_Name": "Hành tây",
+        "_Describe": "Người trồng hành tây không ngửi thấy mùi hành tây!"
+      },
+      "farming_ChaYe": {
+        "_Name": "Trà",
+        "_Describe": "Cây chè vốn là thần dược, đừng bón phân nhiều kẻo không hái được nữa"
+      },
+      "farming_CaoMei": {
+        "_Name": "Dâu tây",
+        "_Describe": "Dâu tây không chỉ ngọt ngào thơm ngon mà còn chứa nhiều vitamin C."
+      },
+      "farming_DaCong": {
+        "_Name": "Hành lá",
+        "_Describe": "Hành lá chấm nước sốt, ăn càng nhiều càng mập"
+      },
+      "orchard_PingGuo": {
+        "_Name": "Táo",
+        "_Describe": "Trái cây phổ biến nhất"
+      },
+      "orchard_Li": {
+        "_Name": "梨",
+        "_Describe": "Đầy đặn mọng nước, ngọt hơn cả truyền thuyết"
+      },
+      "orchard_ChengZi": {
+        "_Name": "Cam",
+        "_Describe": "Chém một nhát, nước thịt chảy ra hết rồi"
+      },
+      "orchard_PuTao": {
+        "_Name": "Nho",
+        "_Describe": "Nho chín rồi mới có thể làm rượu"
+      },
+      "orchard_YingTao": {
+        "_Name": "Anh đào",
+        "_Describe": "Con khỉ leo lên cây anh đào, muốn ăn vị ngon cao cấp"
+      },
+      "orchard_HongZao": {
+        "_Name": "Táo đỏ",
+        "_Describe": "Kích thước lớn!Mềm đỏ!Ngọt!"
+      },
+      "orchard_XingZi": {
+        "_Name": "Hạnh Tử",
+        "_Describe": "Quả mơ trên ngọn cành hé nở, phấn hồng nhạt phai trắng như son môi."
+      },
+      "orchard_ShiZi": {
+        "_Name": "Hồng",
+        "_Describe": "Hồ đào Lập thu, lê Bạch lộ,\nHồng Hàn lộ đã đỏ vỏ."
+      },
+      "orchard_TaoZi": {
+        "_Name": "Đào",
+        "_Describe": "Thích ăn đào, còn thích hình dáng của quả đào hơn nữa!"
+      },
+      "orchard_LiZi": {
+        "_Name": "Mận",
+        "_Describe": "Quả hồng táo là trái cây ngon, quả táo tàu và mận đen còn có giá trị hơn."
+      },
+      "orchard_HeTao": {
+        "_Name": "Quả óc chó",
+        "_Describe": "Một mẫu vườn hạt óc chó, giá trị hơn mười mẫu ruộng!"
+      },
+      "orchard_BanLi": {
+        "_Name": "Hạt dẻ",
+        "_Describe": "Hương hoa quế thoang thoảng, hạt dẻ vàng ươm, trên núi Cao Phường mùa thu chín tầng!"
+      },
+      "flowers_MeiGui": {
+        "_Name": "Hoa hồng",
+        "_Describe": "Tình nhân ngọt ngào trong đêm Nguyên Tiêu, rượu nho ngon và hoa hồng đỏ thắm"
+      },
+      "flowers_YuJinXiang": {
+        "_Name": "Hoa tulip",
+        "_Describe": "Đào dại ngậm sương xuân, hoa tulip thơm ngát bên bờ hồ"
+      },
+      "flowers_MoLi": {
+        "_Name": "Mộc Lan",
+        "_Describe": "Một bông hoa nhài thật đẹp~"
+      },
+      "flowers_BaiHe": {
+        "_Name": "Yuri",
+        "_Describe": "Gặp nhau tay trắng - Hoa bỉ ngạn"
+      },
+      "flowers_XunYiCao": {
+        "_Name": "Hoa oải hương",
+        "_Describe": "Ý nghĩa hoa oải hương — Tình yêu kiên nhẫn chờ đợi"
+      },
+      "flowers_JuHua": {
+        "_Name": "Hoa cúc",
+        "_Describe": "Hoa cúc nở, hương quế thơm ngát!"
+      },
+      "farm_JiDan": {
+        "_Name": "Trứng",
+        "_Describe": "Giàu dinh dưỡng cho sự sống"
+      },
+      "farm_ZhuRou": {
+        "_Name": "Thịt lợn",
+        "_Describe": "Một trong những loại thức ăn gia cầm phổ biến nhất"
+      },
+      "farm_NiuNai": {
+        "_Name": "Sữa",
+        "_Describe": "Bổ sung canxi!Bổ sung canxi!"
+      },
+      "farm_YangRou": {
+        "_Name": "Thịt cừu",
+        "_Describe": "Vừa giữ ấm lại vừa bổ dưỡng cơ thể!"
+      },
+      "farm_JiRou": {
+        "_Name": "Thịt gà",
+        "_Describe": "Gà mái già đem đi hầm canh!Tươi ngon!"
+      },
+      "farm_FengMi": {
+        "_Name": "Mật ong",
+        "_Describe": "Giúp làm dịu phổi, giảm ho, lại còn ngon nữa!"
+      },
+      "fish_JiYu": {
+        "_Name": "Cá chép",
+        "_Describe": "Cá chép mõm nhọn béo hơn nhiều!"
+      },
+      "fish_LiYu": {
+        "_Name": "Cá chép",
+        "_Describe": "Hòa trung khai vị, hoạt huyết thông lạc!"
+      },
+      "fish_XiaoLongXia": {
+        "_Name": "Tôm càng xanh",
+        "_Describe": "Ninh một nồi cay nồng, thơm phức!"
+      },
+      "fish_DaZhaXie": {
+        "_Name": "Cua lông",
+        "_Describe": "Món ngon tuyệt đỉnh giữa hồ"
+      },
+      "fish_ShanBei": {
+        "_Name": "Sò điệp",
+        "_Describe": "Đổi vị hải sản trên bàn ăn.."
+      },
+      "fish_JiaYu": {
+        "_Name": "Ba ba",
+        "_Describe": "Mang về nấu canh là món bổ âm bổ thận tuyệt hảo"
+      },
+      "fish_DuiXia": {
+        "_Name": "Tôm sú",
+        "_Describe": "Nguyên liệu chọn lọc cho bữa cơm gia đình"
+      },
+      "noodle_ManTou": {
+        "_Name": "Bánh bao",
+        "_Describe": "Bánh bao trắng muốt, mềm mại, ngon tuyệt vời"
+      },
+      "noodle_HuaJuan": {
+        "_Name": "Bánh cuộn hoa",
+        "_Describe": "Một loại mì hấp, thường được cuộn thành hình xoắn ốc"
+      },
+      "noodle_YouTiao": {
+        "_Name": "Quẩy",
+        "_Describe": "Ăn kèm với sữa đậu nành sẽ ngon hơn!"
+      },
+      "noodle_MaHua": {
+        "_Name": "Bánh xoắn",
+        "_Describe": "Bánh xoắn ít calo, xu hướng ăn uống lành mạnh mới"
+      },
+      "noodle_YouCongBing": {
+        "_Name": "Bánh hành chiên",
+        "_Describe": "Hương hành thơm phức, giòn tan ngon tuyệt"
+      },
+      "noodle_BaoZi": {
+        "_Name": "Bánh bao",
+        "_Describe": "Món bánh Trung Hoa cổ điển nhất"
+      },
+      "noodle_MianTiao": {
+        "_Name": "Mì",
+        "_Describe": "Món ăn chính được người miền Bắc yêu thích nhất"
+      },
+      "bean_DouFu": {
+        "_Name": "Đậu phụ",
+        "_Describe": "Nguồn protein chất lượng cao phong phú, được mệnh danh là \"thịt thực vật\""
+      },
+      "bean_FuZhu": {
+        "_Name": "Đậu phụ khô",
+        "_Describe": "Sản phẩm đậu truyền thống của người Hán - Cách làm đậu phụ cuộn"
+      },
+      "bean_DouFuGan": {
+        "_Name": "Đậu phụ khô",
+        "_Describe": "Món ăn được mệnh danh là \"Giò sống thượng hạng\""
+      },
+      "bean_DouFuRu": {
+        "_Name": "Đậu phụ lên men",
+        "_Describe": "“Vũ khí quốc dân” giúp ăn cơm ngon hơn"
+      },
+      "bean_DouYa": {
+        "_Name": "Giá đỗ",
+        "_Describe": "Món “phụ kiện” hoàn hảo để kết hợp với các loại thực phẩm chính"
+      },
+      "bean_ChuDouFu": {
+        "_Name": "Đậu phụ thối",
+        "_Describe": "Ngửi thì hôi, ăn lại ngon!"
+      },
+      "egg_LuDan": {
+        "_Name": "Trứng kho",
+        "_Describe": "Trứng luộc trong nước sốt đặc"
+      },
+      "egg_XianDan": {
+        "_Name": "Trứng muối",
+        "_Describe": "Sản phẩm trứng được ướp muối kỹ lưỡng"
+      },
+      "egg_SongHuaDan": {
+        "_Name": "Trứng bắc thảo",
+        "_Describe": "Chỉ cần thử một miếng là sẽ mê ngay"
+      },
+      "egg_XianDanHuang": {
+        "_Name": "Lòng đỏ trứng muối",
+        "_Describe": "Các sản phẩm trứng được ướp muối tương tự"
+      },
+      "egg_ChaYeDan": {
+        "_Name": "Trứng trà",
+        "_Describe": "Trứng luộc với nước trà"
+      },
+      "meat_HuoTui": {
+        "_Name": "Thịt nguội",
+        "_Describe": "Đùi động vật được ướp muối hoặc hun khói"
+      },
+      "meat_XiangChang": {
+        "_Name": "Xúc xích",
+        "_Describe": "Người đại diện cho hai chữ “Ngang tàng”"
+      },
+      "meat_XunRou": {
+        "_Name": "Thịt hun khói",
+        "_Describe": "Ăn kèm với hành lá thì tuyệt vời luôn!"
+      },
+      "meat_LaRou": {
+        "_Name": "Thịt xông khói",
+        "_Describe": "Hàng Tết quan trọng!!"
+      },
+      "oil_DaDouYou": {
+        "_Name": "Dầu đậu nành",
+        "_Describe": "Sử dụng dầu ép từ đậu nành"
+      },
+      "oil_XiangYou": {
+        "_Name": "Dầu mè",
+        "_Describe": "Dầu ép từ hạt mè"
+      },
+      "oil_ZhiMaJiang": {
+        "_Name": "Mè rang nghiền",
+        "_Describe": "Nước sốt làm từ mè nghiền"
+      },
+      "oil_LaJiaoYou": {
+        "_Name": "Dầu ớt",
+        "_Describe": "Cuộc đụng độ mãnh liệt giữa bột ớt và dầu đậu nành!"
+      },
+      "milk_NaiYou": {
+        "_Name": "Kem",
+        "_Describe": "Sản phẩm thơm ngon từ sữa tươi và chất béo"
+      },
+      "milk_HuangYou": {
+        "_Name": "Bơ",
+        "_Describe": "Chất béo rắn được chế biến từ sữa"
+      },
+      "milk_ZhiShi": {
+        "_Name": "Phô mai",
+        "_Describe": "Một loại sản phẩm sữa lên men"
+      },
+      "milk_SuanNai": {
+        "_Name": "Sữa chua",
+        "_Describe": "Thức uống sữa vị chua ngọt"
+      },
+      "sugar_BaiTang": {
+        "_Name": "Đường trắng",
+        "_Describe": "Đường ép từ mía!Trắng như tuyết"
+      },
+      "sugar_BingTang": {
+        "_Name": "Đường phèn",
+        "_Describe": "Đường trắng kết tinh to!Miếng to thì đã hơn!"
+      },
+      "sugar_HongTang": {
+        "_Name": "Đường nâu",
+        "_Describe": "Kẹo cấp độ cao hơn có mật ong"
+      },
+      "sugar_MaiYaTang": {
+        "_Name": "Mạch nha",
+        "_Describe": "Có tác dụng giải độc và làm đẹp da đấy!"
+      },
+      "sauce_ChengCu": {
+        "_Name": "Giấm đen",
+        "_Describe": "Nguồn vị chua kinh điển"
+      },
+      "sauce_BaiCu": {
+        "_Name": "Giấm trắng",
+        "_Describe": "Giấm dùng được cho nhiều mục đích hơn!"
+      },
+      "sauce_ShengChou": {
+        "_Name": "Xì dầu nhạt",
+        "_Describe": "Màu sắc nhã nhặn, hương vị đậm đà, mùi nước tương nồng nàn"
+      },
+      "sauce_LaoChou": {
+        "_Name": "Xì dầu đậm",
+        "_Describe": "Cải thiện hương vị và tăng thêm màu sắc!"
+      },
+      "pickle_PaoCai": {
+        "_Name": "Kim chi",
+        "_Describe": "Ăn nhiều có thể biến thành oppa Hàn Quốc"
+      },
+      "pickle_SuanCai": {
+        "_Name": "Cải muối chua",
+        "_Describe": "Được ủ theo kiểu truyền thống nghiêm chỉnh!Không phải đâu....."
+      },
+      "pickle_HuangDouJiang": {
+        "_Name": "Tương đậu nành",
+        "_Describe": "Cơm trộn hay món xào đều tuyệt vời!"
+      },
+      "pickle_DouBanJiang": {
+        "_Name": "Tương đậu Douban",
+        "_Describe": "Món ăn gia đình không thể thiếu!"
+      },
+      "pickle_TangSuan": {
+        "_Name": "Tỏi ngâm đường",
+        "_Describe": "Cắn một miếng, chua ngọt giòn mát!"
+      },
+      "snacks_GuoBa": {
+        "_Name": "Cơm cháy",
+        "_Describe": "Bạn nào dạ dày yếu thì nên ăn ít lại nhé"
+      },
+      "snacks_BaoMiHua": {
+        "_Name": "Bỏng ngô",
+        "_Describe": "Đồ ăn vặt không thể thiếu khi xem phim!"
+      },
+      "snacks_ShouPian": {
+        "_Name": "Khoai tây chiên",
+        "_Describe": "Người bạn đồng hành tuyệt vời khi ở nhà"
+      },
+      "snacks_LaTiao": {
+        "_Name": "Mì cay",
+        "_Describe": "Tràn ngập hương vị tuổi thơ"
+      },
+      "snacks_HongShouPian": {
+        "_Name": "Khoai lang chiên giòn",
+        "_Describe": "Liên Hợp Quốc ca ngợi đây là thực phẩm lành mạnh nhất"
+      },
+      "snacks_TaoChaoBanLi": {
+        "_Name": "Hạt dẻ rang đường",
+        "_Describe": "Bóng loáng, da giòn dễ bóc, thơm ngon ngọt ngào"
+      },
+      "snacks_JiaoYanHeTao": {
+        "_Name": "Hạt óc chó rang muối tiêu",
+        "_Describe": "Giòn tan, thơm ngon, ăn một miếng là không thể dừng lại"
+      },
+      "cake_DanHuangSu": {
+        "_Name": "Bánh trứng muối",
+        "_Describe": "Giòn tan, thơm ngon, ăn một miếng là không thể dừng lại"
+      },
+      "cake_HeTaoSu": {
+        "_Name": "Bánh hạt óc chó giòn",
+        "_Describe": "Hương vị dẻo thơm, hạt đào thoang thoảng mùi thanh"
+      },
+      "cake_LaoPoBing": {
+        "_Name": "Bánh vợ yêu",
+        "_Describe": "Bánh vợ làm!"
+      },
+      "cake_HuaShengSu": {
+        "_Name": "Bánh đậu phộng giòn",
+        "_Describe": "Cắn một miếng là đầy nhân trong miệng!"
+      },
+      "cake_LongXuSu": {
+        "_Name": "Bánh quế râu rồng",
+        "_Describe": "Mềm dẻo và dai ngon!"
+      },
+      "baking_MianBao": {
+        "_Name": "Bánh mì",
+        "_Describe": "Món chính được cả phương Đông và phương Tây yêu thích"
+      },
+      "baking_BingGan": {
+        "_Name": "Bánh quy",
+        "_Describe": "Một trong những món ăn vặt được mọi người ưu tiên hàng đầu"
+      },
+      "baking_DanGao": {
+        "_Name": "Bánh kem",
+        "_Describe": "Sự kết hợp hoàn hảo giữa trứng và lúa mì"
+      },
+      "baking_NaiYouDanGao": {
+        "_Name": "Bánh kem",
+        "_Describe": "Ăn kèm với kem sẽ ngon hơn đấy!"
+      },
+      "baking_GuoJiangDanGao": {
+        "_Name": "Bánh kem mứt",
+        "_Describe": "Mứt cũng ngon, vị chua ngọt giúp giải ngấy"
+      },
+      "fruit_XingRen": {
+        "_Name": "Hạnh nhân",
+        "_Describe": "Nhiều nhân vật phụ trong các món ngọt"
+      },
+      "fruit_XingGan": {
+        "_Name": "Mơ khô",
+        "_Describe": "Tiếp đãi khách thật tuyệt vời"
+      },
+      "fruit_MiZao": {
+        "_Name": "Mứt táo tàu",
+        "_Describe": "Ứng dụng đa dạng, dùng để pha trà hay ăn kèm bánh ngọt đều rất hợp."
+      },
+      "fruit_ShiZiBing": {
+        "_Name": "Bánh hồng",
+        "_Describe": "Bánh hồng ngâm, vị ngọt và dinh dưỡng tăng gấp đôi"
+      },
+      "fruit_CaoMeiJiang": {
+        "_Name": "Mứt dâu",
+        "_Describe": "Ăn kèm với bánh mì thì tuyệt hơn!"
+      },
+      "fruit_HuaShengJiang": {
+        "_Name": "Bơ đậu phộng",
+        "_Describe": "Ăn cùng cơm một muỗng, ngon tuyệt!"
+      },
+      "fruit_PuTaoGan": {
+        "_Name": "Nho khô",
+        "_Describe": "Dù là món ăn vặt nhỏ hay kết hợp với đồ ngọt đều rất hợp."
+      },
+      "fruit_YingTaoJiang": {
+        "_Name": "Mứt anh đào",
+        "_Describe": "Chán mấy loại mứt khác rồi, đổi loại này cho đỡ ngán!"
+      },
+      "seafood_XianYu": {
+        "_Name": "Cá muối",
+        "_Describe": "Nhìn dáng vẻ đó, chắc là không thể lật người được nữa rồi"
+      },
+      "seafood_XiaRouGan": {
+        "_Name": "Tôm khô",
+        "_Describe": "Thực phẩm bổ sung canxi chất lượng cao!"
+      },
+      "seafood_YuWan": {
+        "_Name": "Viên cá",
+        "_Describe": "Có thể ăn một miếng lớn thịt cá"
+      },
+      "seafood_XieRouBang": {
+        "_Name": "Que cua",
+        "_Describe": "Làm sushi thêm một que sẽ ngon hơn nhiều!"
+      },
+      "seafood_XiaWan": {
+        "_Name": "Viên tôm",
+        "_Describe": "Bộ đôi hoàn hảo cho lẩu"
+      },
+      "beverage_XiGuaZhi": {
+        "_Name": "Nước ép dưa hấu",
+        "_Describe": "Mùa hè làm một ly!Siêu đã!"
+      },
+      "beverage_ChengZhi": {
+        "_Name": "Nước cam",
+        "_Describe": "Đồ uống mà trẻ em đều yêu thích"
+      },
+      "beverage_HuoTaoZhi": {
+        "_Name": "Nước ép đào vàng",
+        "_Describe": "Vị thơm nhẹ, còn có cả thịt quả nữa!"
+      },
+      "beverage_PingGuoCu": {
+        "_Name": "Giấm táo",
+        "_Describe": "Nó là đồ uống!Không phải gia vị"
+      },
+      "beverage_ShiJinGuoZhi": {
+        "_Name": "Nước ép trái cây hỗn hợp",
+        "_Describe": "Cuộc đại chiến trái cây!"
+      },
+      "makeWine_BaiJiu": {
+        "_Name": "Rượu trắng",
+        "_Describe": "Nhân vật chính trên bàn ăn Trung Hoa!"
+      },
+      "makeWine_HuangJiu": {
+        "_Name": "Rượu Hoàng",
+        "_Describe": "Một trong những loại rượu cổ xưa nhất thế giới"
+      },
+      "makeWine_LaoZao": {
+        "_Name": "Rượu gạo nếp",
+        "_Describe": "Ngọt ngào!Nam nữ già trẻ đều thích!"
+      },
+      "makeWine_PuTaoJiu": {
+        "_Name": "Rượu vang",
+        "_Describe": "Nhìn bao bì là biết đắt, sang trọng"
+      },
+      "makeWine_PiJiu": {
+        "_Name": "Bia",
+        "_Describe": "Uống cốc lớn mới đã hơn!"
+      },
+      "makeWine_YaoJiu": {
+        "_Name": "Rượu thuốc",
+        "_Describe": "Ông lão uống rồi trường thọ!"
+      },
+      "Tea_HongCha": {
+        "_Name": "Trà đen",
+        "_Describe": "Trà sau khi lên men, hương vị đậm đà"
+      },
+      "Tea_LvCha": {
+        "_Name": "Trà xanh",
+        "_Describe": "Lựa chọn đồ uống cho người giảm cân"
+      },
+      "Tea_WuLongCha": {
+        "_Name": "Trà Ô Long",
+        "_Describe": "Trà Ô Long Đá, vị thanh mát"
+      },
+      "Tea_MoLiHuaCha": {
+        "_Name": "Trà hoa nhài",
+        "_Describe": "Hương vị thanh mát, ngọt dịu"
+      },
+      "Tea_MeiGuiCha": {
+        "_Name": "Trà hoa hồng",
+        "_Describe": "Dưỡng âm làm đẹp, điều hòa khí huyết, phái nữ vô cùng yêu thích"
+      },
+      "Tea_JuHuaCha": {
+        "_Name": "Trà hoa cúc",
+        "_Describe": "Sản phẩm giải nhiệt, giải độc hiệu quả"
+      },
+      "fresh_HuaShu": {
+        "_Name": "Bó hoa",
+        "_Describe": "Lựa chọn hàng đầu dành cho phái đẹp, biểu tượng của sự lãng mạn"
+      },
+      "fresh_HuaLan": {
+        "_Name": "Giỏ hoa",
+        "_Describe": "Trang trí cho các dịp lễ hội khác nhau"
+      },
+      "fresh_ShouPengGua": {
+        "_Name": "Cầm hoa",
+        "_Describe": "Chứng kiến khoảnh khắc hạnh phúc quan trọng của cô dâu"
+      },
+      "material_MuCai": {
+        "_Name": "Gỗ",
+        "_Describe": "Nguyên liệu cần thiết để nâng cấp công trình"
+      },
+      "material_DaoCao": {
+        "_Name": "Sàn nhà",
+        "_Describe": "Nguyên liệu cần thiết để nâng cấp công trình"
+      },
+      "material_ShaZi": {
+        "_Name": "Gạch",
+        "_Describe": "Nguyên liệu cần thiết để nâng cấp công trình"
+      },
+      "WJ_QianBi": {
+        "_Name": "Bút chì",
+        "_Describe": "xxxxxxxxx"
+      },
+      "WJ_XiangPi": {
+        "_Name": "Cục tẩy",
+        "_Describe": "xxxxxxxxx"
+      },
+      "WJ_ZhongXingBi": {
+        "_Name": "Bút mực trung tính",
+        "_Describe": "xxxxxxxxx"
+      },
+      "WJ_ZuoYeBen": {
+        "_Name": "Sổ bài tập",
+        "_Describe": "xxxxxxxxx"
+      },
+      "WJ_GangBi": {
+        "_Name": "Bút máy",
+        "_Describe": "xxxxxxxxx"
+      },
+      "WJ_QianBiDao": {
+        "_Name": "Dao rọc giấy",
+        "_Describe": "xxxxxxxxx"
+      },
+      "WJ_JiaoShui": {
+        "_Name": "Keo dán",
+        "_Describe": "xxxxxxxxx"
+      },
+      "WJ_RiJiBen": {
+        "_Name": "Nhật ký",
+        "_Describe": "xxxxxxxxx"
+      },
+      "WJ_WenJuHe": {
+        "_Name": "Hộp bút",
+        "_Describe": "xxxxxxxxx"
+      },
+      "WJ_YuanZhuBi": {
+        "_Name": "Bút bi",
+        "_Describe": "xxxxxxxxx"
+      },
+      "WJ_JianDao": {
+        "_Name": "Kéo",
+        "_Describe": "xxxxxxxxx"
+      },
+      "WJ_DingShuJi": {
+        "_Name": "Cái dập ghim",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SP_LeShiShuPian": {
+        "_Name": "Khoai tây chiên LeTV",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SP_MianCuiQiao": {
+        "_Name": "Bánh Quy Giòn",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SP_KuangQuanShui": {
+        "_Name": "Nước khoáng",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SP_XiaTiao": {
+        "_Name": "Que tôm",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SP_KouXiangTang": {
+        "_Name": "Kẹo cao su",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SP_LaTiao": {
+        "_Name": "Mì cay",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SP_FangBianMian": {
+        "_Name": "Mì ăn liền",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SP_WaHaHaADGaiNai": {
+        "_Name": "WowHaha sữa AD canxi",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SP_KangShiFuHongCha": {
+        "_Name": "Trà Đào Đá Kang Shifu",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SP_XianChengDuo": {
+        "_Name": "Cam Tươi",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SP_KeLe": {
+        "_Name": "Coca",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SP_XueBi": {
+        "_Name": "Sprite",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SH_YaGao": {
+        "_Name": "Kem đánh răng",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SH_YaShua": {
+        "_Name": "Bàn chải đánh răng",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SH_WeiShengZhi": {
+        "_Name": "Giấy vệ sinh",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SH_TuoXie": {
+        "_Name": "Dép lê",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SH_TiXuDao": {
+        "_Name": "Dao cạo râu",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SH_XiYiFen": {
+        "_Name": "Bột giặt",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SH_KuaiZi": {
+        "_Name": "Đũa",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SH_Wan": {
+        "_Name": "碗",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SH_BeiZi": {
+        "_Name": "Cốc",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SH_MaoJin": {
+        "_Name": "Khăn tắm",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SH_WeiShengJin": {
+        "_Name": "Băng vệ sinh",
+        "_Describe": "xxxxxxxxx"
+      },
+      "SH_XiFaShui": {
+        "_Name": "Dầu gội đầu",
+        "_Describe": "xxxxxxxxx"
+      },
+      "XY_RenShen": {
+        "_Name": "Cà rốt",
+        "_Describe": "Cho vào thuốc sắc, hầm canh rất hiệu quả!"
+      },
+      "XY_LuRong": {
+        "_Name": "Nhung hươu",
+        "_Describe": "Bồi bổ thận dương, bổ tinh huyết, tăng cường gân cốt!"
+      },
+      "XY_LingZhi": {
+        "_Name": "Nấm Linh Chi",
+        "_Describe": "Đây đúng là bảo vật thiên tài..."
+      },
+      "XY_YanWu": {
+        "_Name": "Tổ yến",
+        "_Describe": "Dù là nước bọt của Yến, nhưng cũng là báu vật đấy..."
+      },
+      "XY_YuChi": {
+        "_Name": "Vi cá",
+        "_Describe": "Vây cá mập, nguyên liệu thượng hạng tươi ngon và béo ngậy"
+      },
+      "XY_HaiShen": {
+        "_Name": "Hải sâm",
+        "_Describe": "Món ngon trong 'Bát Trân'"
+      },
+      "XY_YinEr": {
+        "_Name": "Tuyết nhĩ",
+        "_Describe": "Còn gọi là tai trắng, thích hợp để nấu canh hoặc trộn salad"
+      },
+      "XY_SongRong": {
+        "_Name": "Nấm Matsutake",
+        "_Describe": "Các loại nấm ăn phổ biến"
+      },
+      "XY_XueLi": {
+        "_Name": "Cóc tuyết",
+        "_Describe": "Dầu ếch có công dụng làm thuốc"
+      },
+      "XY_ZhongCaoYao": {
+        "_Name": "Thảo dược Trung y",
+        "_Describe": "Mang về cho lão đại, có thể bán được giá cao"
+      },
+      "XY_BaoYu": {
+        "_Name": "Bào ngư",
+        "_Describe": "Nguyên liệu thượng hạng!Biểu tượng của sự xa hoa"
+      },
+      "XY_ChongCao": {
+        "_Name": "Đông trùng hạ thảo",
+        "_Describe": "Dược liệu cao cấp cầm máu và hóa đàm"
+      },
+      "XY_GouQi": {
+        "_Name": "Kỷ tử",
+        "_Describe": "Bình giữ nhiệt ngâm kỷ tử!"
+      },
+      "eat_ZhaJiangMian": {
+        "_Name": "Mì sốt tương đậu",
+        "_Describe": "Một trong mười loại mì nổi tiếng nhất Trung Quốc!"
+      },
+      "eat_ReGanMian": {
+        "_Name": "Mì trộn nóng",
+        "_Describe": "Đặc sản Vũ Hán, trộn một chút sốt mè, thơm phức!"
+      },
+      "eat_ChaoMian": {
+        "_Name": "Mì xào",
+        "_Describe": "Nhân vật chính của chợ đêm lớn!Mì xào!"
+      },
+      "eat_SuanTangMian": {
+        "_Name": "Mì nước chua",
+        "_Describe": "Bát đầy hương vị giấm"
+      },
+      "eat_YangZhouChaoFan": {
+        "_Name": "Cơm chiên Dương Châu",
+        "_Describe": "Nhiều nguyên liệu, ngon miệng lại đẹp mắt!"
+      },
+      "eat_HunDun": {
+        "_Name": "Hoành thánh",
+        "_Describe": "Món ăn truyền thống dân gian, tiền thân của bánh há cảo"
+      },
+      "eat_ChaoHeFen": {
+        "_Name": "Phở xào",
+        "_Describe": "Ăn mì xào chán rồi, đổi món mới cho tươi mới"
+      },
+      "eat_ShuiJiao": {
+        "_Name": "Bánh bao nước",
+        "_Describe": "Món ăn mà người Trung Quốc ai cũng yêu thích"
+      },
+      "eat_XiaoLongBao": {
+        "_Name": "Bánh bao hấp nhỏ",
+        "_Describe": "Vỏ mỏng nhân nhiều, một xửng vừa đủ"
+      },
+      "eat_YouPoMian": {
+        "_Name": "Mì trộn dầu ớt",
+        "_Describe": "Đặc sản ẩm thực Thiểm Tây, sự kết hợp giữa ớt và dầu nóng"
+      },
+      "eat_ChongQingXiaoMian": {
+        "_Name": "Mì nhỏ Trùng Khánh",
+        "_Describe": "Một bát mì nhỏ, đại diện cho một vùng đất"
+      },
+      "eat_XieHuangBao": {
+        "_Name": "Bánh bao nhân trứng cua",
+        "_Describe": "Bánh bao nhân trứng cua quý hiếm, sang trọng"
+      },
+      "eat_ChunJuan": {
+        "_Name": "Chả giò",
+        "_Describe": "Nghe nói đây là món ăn vặt mà Hoàng Thượng yêu thích nhất"
+      },
+      "eat_HaiXianChaoFan": {
+        "_Name": "Cơm chiên hải sản",
+        "_Describe": "Món cơm chiên này đắt hơn nhiều so với những món khác!"
+      },
+      "eat_BaBaoTianFan": {
+        "_Name": "Xôi tám vị",
+        "_Describe": "Ngọt bùi béo ngậy, điểm tô sắc màu trên bàn ăn"
+      },
+      "eat_SuanNiHuangGua": {
+        "_Name": "Dưa leo trộn tỏi",
+        "_Describe": "Món khai vị thanh mát, không món nào xứng đáng mở màn hơn nó"
+      },
+      "eat_JianJiaoPiDan": {
+        "_Name": "Ớt xanh trứng bắc thảo",
+        "_Describe": "Món ăn nguội gia đình, ăn một lần lại muốn ăn thêm"
+      },
+      "eat_LiangBanDouFuSi": {
+        "_Name": "Đậu phụ trộn sợi",
+        "_Describe": "Đậu phụ khô thái sợi trộn với dầu mè thật tuyệt!"
+      },
+      "eat_LiangBanZhuTouRou": {
+        "_Name": "Thịt đầu heo trộn lạnh",
+        "_Describe": "Thịt đầu heo trộn dầu ớt, món khoái khẩu của dân nhậu"
+      },
+      "eat_LuWeiPingPan": {
+        "_Name": "Đĩa mặn thập cẩm",
+        "_Describe": "Món kho đặc sản được yêu thích nhất, gì cũng có!"
+      },
+      "eat_JiaoMaJi": {
+        "_Name": "Gà Tẩm Ớt Tê",
+        "_Describe": "Món ăn kinh điển, vị tê cay đậm đà, kết cấu mềm mại và ngọt ngào"
+      },
+      "eat_BaiTieYangRou": {
+        "_Name": "Thịt cừu luộc",
+        "_Describe": "Chấm với nước sốt đậm đà thế này, chẳng phải còn ngon hơn món chính sao?"
+      },
+      "eat_LaoHuCai": {
+        "_Name": "Cải hổ",
+        "_Describe": "Hương vị đậm đà, cay nồng, thanh mát kích thích vị giác"
+      },
+      "eat_LaoCouHuaSheng": {
+        "_Name": "Đậu phộng giấm cổ truyền",
+        "_Describe": "Khách quen trên bàn rượu"
+      },
+      "eat_HuoShanPiaoXue": {
+        "_Name": "Tuyết rơi trên núi lửa",
+        "_Describe": "Chua chua ngọt ngọt, món khoái khẩu của các bé và các quý cô"
+      },
+      "eat_LiangBanFuZhu": {
+        "_Name": "Đậu phụ khô trộn lạnh",
+        "_Describe": "Hành lá thơm kết hợp với dầu ớt và đậu phụ khô mềm thơm, kích thích vị giác!"
+      },
+      "eat_MaLaYangRou": {
+        "_Name": "Thịt cừu cay tê",
+        "_Describe": "Thịt cừu kết hợp với vị cay đúng là sự kết hợp trời sinh"
+      },
+      "eat_ShuiGuoShaLa": {
+        "_Name": "Salad trái cây",
+        "_Describe": "Ăn mãi món Trung rồi, đổi vị một chút đi"
+      },
+      "eat_LianBanPaoCai": {
+        "_Name": "Kim chi trộn lạnh",
+        "_Describe": "Món khai vị cay, kích thích vị giác và rất hợp ăn với cơm"
+      },
+      "eat_ZuiXia": {
+        "_Name": "Tôm say",
+        "_Describe": "Con tôm này còn sống đấy....."
+      },
+      "eat_QingZhengLiYu": {
+        "_Name": "Cá chép hấp",
+        "_Describe": "Ăn cay xong thì thưởng thức miếng cá thơm mát!"
+      },
+      "eat_HongShaoLiYu": {
+        "_Name": "Cá chép kho tiêu",
+        "_Describe": "Cá mềm thịt thơm, nước sốt đậm đà hương vị"
+      },
+      "eat_MaLaXiaoLongXia": {
+        "_Name": "Tôm càng xanh cay nồng",
+        "_Describe": "Món chính hạng nhất tại chợ đêm"
+      },
+      "eat_XiangLaXie": {
+        "_Name": "Cua cay thơm",
+        "_Describe": "Thơm, cay, tươi, giòn, giàu dinh dưỡng"
+      },
+      "eat_TuDouSi": {
+        "_Name": "Khoai tây bào sợi",
+        "_Describe": "Một trong những món ăn gia đình phổ biến nhất"
+      },
+      "eat_ShiZiTou": {
+        "_Name": "Đầu sư tử",
+        "_Describe": "Viên thịt viên siêu to!Một miếng không thể cắn hết"
+      },
+      "eat_TuDouShaoPaiGu": {
+        "_Name": "Sườn kho khoai tây",
+        "_Describe": "Một trong những nhân vật chính trên bàn ăn, được cả nam nữ già trẻ yêu thích"
+      },
+      "eat_MaPoDuFu": {
+        "_Name": "Đậu phụ Tứ Xuyên",
+        "_Describe": "Món ăn đặc trưng của ẩm thực Tứ Xuyên"
+      },
+      "eat_GongBaoJiDing": {
+        "_Name": "Gà Kung Pao",
+        "_Describe": "Mười món ăn nổi tiếng nhất Trung Quốc!"
+      },
+      "eat_BaSiHongShou": {
+        "_Name": "Khoai lang chiên giòn",
+        "_Describe": "Ngoài giòn trong mềm, ngọt thơm không ngấy"
+      },
+      "eat_CongShaoHaiShen": {
+        "_Name": "Bào ngư hầm hành",
+        "_Describe": "Một trong \"Tám món ngon cổ kim\", hương hành thơm đậm đà"
+      },
+      "eat_SuanRongZhengShanBei": {
+        "_Name": "Sò điệp hấp tỏi",
+        "_Describe": "Món ăn tuyệt vời để giải ngấy!"
+      },
+      "eat_XiangGanChaoLaRou": {
+        "_Name": "Thịt xông khói xào đậu phụ khô",
+        "_Describe": "Món ăn tuyệt vời để ăn cùng cơm!Ông chủ, cho thêm cơm!"
+      },
+      "eat_HongShaoRou": {
+        "_Name": "Thịt kho tàu",
+        "_Describe": "Có thể nói đây là món ăn kinh điển trong những món kinh điển"
+      },
+      "eat_XiHongShiChaoJiDan": {
+        "_Name": "Cà chua xào trứng",
+        "_Describe": "Món ăn kinh điển mà trẻ con nào cũng biết làm"
+      },
+      "eat_LiYuDouFuTang": {
+        "_Name": "Canh đậu phụ cá chép",
+        "_Describe": "Bổ khí dưỡng huyết, kiện tỳ khai vị, hương vị thơm ngon"
+      },
+      "eat_HuLuoBoPaiGuTang": {
+        "_Name": "Canh sườn củ cải",
+        "_Describe": "Món canh gia đình, nước dùng thịt có vị ngọt thanh của củ cải"
+      },
+      "eat_XiHongShiJiDanTang": {
+        "_Name": "Canh trứng cà chua",
+        "_Describe": "Chua chua ngọt ngọt, món canh gia đình ai cũng yêu thích"
+      },
+      "eat_LaoZaoJiDanTang": {
+        "_Name": "Canh trứng rượu gạo nếp",
+        "_Describe": "Món chè ngọt mà trẻ con thích"
+      },
+      "eat_RenShenDunJiTang": {
+        "_Name": "Canh gà hầm nhân sâm",
+        "_Describe": "Nước dùng bổ dưỡng, người cao tuổi nên uống nhiều hơn"
+      },
+      "eat_JiaYuTang": {
+        "_Name": "Canh ba ba",
+        "_Describe": "Bổ âm bổ dương!Thần dược đại bổ!"
+      },
+      "eat_SanXianTang": {
+        "_Name": "Canh ba vị",
+        "_Describe": "Cách làm đơn giản, hương vị thơm ngon"
+      },
+      "eat_LuoSongTang": {
+        "_Name": "Súp Borscht",
+        "_Describe": "Thử món ăn của người nước ngoài"
+      },
+      "eat_YuChiYinErYanWoGeng": {
+        "_Name": "Súp tổ yến vi cá và tuyết nhĩ",
+        "_Describe": "Thực phẩm bổ dưỡng hàng đầu, còn có cả vi cá mập - một nguyên liệu cao cấp"
+      },
+      "eat_BaoBaoZhou": {
+        "_Name": "Cháo tám vị",
+        "_Describe": "Bổ tỳ dưỡng vị, tiêu trệ giảm cân, ích khí an thần"
+      },
+      "eat_NiuNaiDunXueHa": {
+        "_Name": "Sữa hầm tuyết hà",
+        "_Describe": "Thực phẩm bổ dưỡng làm đẹp da, món khoái khẩu của phái nữ!"
+      },
+      "eat_YuWanTang": {
+        "_Name": "Canh viên cá",
+        "_Describe": "Ngon ngọt như canh cá, còn đậm đà hơn cả canh cá"
+      },
+      "eat_FuoTiaoQiang": {
+        "_Name": "Phật nhảy tường",
+        "_Describe": "Được mệnh danh là món canh số một thế giới, món ăn thượng hạng"
+      },
+      "eat_XiHuShuRouGeng": {
+        "_Name": "Canh thịt nạc Hồ Tây",
+        "_Describe": "Món ăn tuyệt hảo dưỡng nhan dưỡng sắc"
+      },
+      "eat_SuanLaTang": {
+        "_Name": "Canh chua cay",
+        "_Describe": "ĐâyThế nhưng là món ăn quốc yến đấy!"
+      },
+      "Waste_WeiShangZhi": {
+        "_Name": "Giấy vệ sinh",
+        "_Describe": "xxx"
+      },
+      "Waste_YanDi": {
+        "_Name": "Tàn thuốc",
+        "_Describe": "xxx"
+      },
+      "Waste_YiCiXingKuaiZi": {
+        "_Name": "Đũa dùng một lần",
+        "_Describe": "xxx"
+      },
+      "Waste_YongGuoCanJinZhi": {
+        "_Name": "Khăn giấy đã sử dụng",
+        "_Describe": "xxx"
+      },
+      "Waste_YiCiXingZhiBei": {
+        "_Name": "Cốc nước dùng một lần",
+        "_Describe": "xxx"
+      },
+      "Waste_FeiQiKouZhao": {
+        "_Name": "Khẩu trang đã bỏ",
+        "_Describe": "xxx"
+      },
+      "Waste_YuGu": {
+        "_Name": "Xương cá",
+        "_Describe": "xxx"
+      },
+      "Waste_BingQiLinQianTong": {
+        "_Name": "Kem ốc quế",
+        "_Describe": "xxx"
+      },
+      "Waste_XiangJiaoPi": {
+        "_Name": "Vỏ chuối",
+        "_Describe": "xxx"
+      },
+      "Waste_JuZiPi": {
+        "_Name": "Vỏ cam",
+        "_Describe": "xxx"
+      },
+      "Waste_PingGuoHe": {
+        "_Name": "Hạt táo",
+        "_Describe": "xxx"
+      },
+      "Waste_GuTou": {
+        "_Name": "Xương",
+        "_Describe": "xxx"
+      },
+      "Waste_YiLaGuan": {
+        "_Name": "Lon nhôm",
+        "_Describe": "xxx"
+      },
+      "Waste_KuangQuanShuiPing": {
+        "_Name": "Chai nước khoáng",
+        "_Describe": "xxx"
+      },
+      "Waste_JiuShouJi": {
+        "_Name": "Điện thoại cũ",
+        "_Describe": "xxx"
+      },
+      "Waste_FeiZhi": {
+        "_Name": "Giấy vụn",
+        "_Describe": "xxx"
+      },
+      "Waste_WanJu": {
+        "_Name": "Đồ chơi",
+        "_Describe": "xxx"
+      },
+      "Waste_PiJiuPing": {
+        "_Name": "Chai bia",
+        "_Describe": "xxx"
+      },
+      "Waste_DianChi": {
+        "_Name": "Pin",
+        "_Describe": "xxx"
+      },
+      "Waste_QianBi": {
+        "_Name": "Bút chì",
+        "_Describe": "xxx"
+      },
+      "Waste_DaHuoJi": {
+        "_Name": "Bật lửa",
+        "_Describe": "xxx"
+      },
+      "Waste_JiaoNang": {
+        "_Name": "Viên nang",
+        "_Describe": "xxx"
+      },
+      "Waste_FeiQiYouTong": {
+        "_Name": "Thùng sơn thải",
+        "_Describe": "xxx"
+      },
+      "Waste_DianDengPao": {
+        "_Name": "Bóng đèn",
+        "_Describe": "xxx"
+      },
+      "aaaaaa": {
+        "_Name": "xx",
+        "_Describe": "xxx"
+      }
+    },
+    "secretary": {
+      "lead1": {
+        "1": "Ông già này suốt ngày chỉ biết làm bừa.",
+        "2": "Cả ngày chỉ biết hút thuốc, chẳng giúp được việc gì cả",
+        "3": "Ông già này, ngày nào cũng nghĩ gì vậy nhỉ",
+        "4": "Đồ ngốc ơi, phải cố gắng lên chứ!",
+        "5": "Lão già này xây cái hồ này cũng khá đẹp đấy",
+        "6": "Con dâu thật đảm đang, con trai tôi thật may mắn",
+        "7": "Cháu gái tuy nghịch ngợm, nhưng cũng rất ngoan.",
+        "8": "Ông già ngốc, làm việc cả đời mà vẫn muốn làm tiếp",
+        "9": "Món này ngon đấy!Trông cũng ổn đấy.",
+        "10": "Ê, cái bánh bao này của tôi làm là tuyệt phẩm đấy!"
+      },
+      "lead2": {
+        "1": "Ông chú của bạn mãi mãi là ông chú của bạn",
+        "2": "Niềm vui của ông chú mày không thể tưởng tượng nổi",
+        "3": "Đứa con trai ngốc của tôi cả ngày cứ ngơ ngẩn như vậy.",
+        "4": "Con dâu thật đảm đang, giúp tôi rất nhiều",
+        "5": "Ông xã, đây có phải là thời kỳ mãn kinh lại đến không?",
+        "6": "Chà, cháu gái tôi nghịch ngợm lắm!",
+        "7": "Hãy xây một cái ao nhỏ ở mảnh đất này cho tiện.",
+        "8": "Quầy tạp hóa hay đấy, có thể kiếm chút tiền tiêu vặt.",
+        "9": "Vì sự phát triển của đất nước, bãi rác này phải được dọn dẹp!",
+        "10": "Sáng sớm đã phải đi chợ phiên!Cố lên!"
+      },
+      "lead3": {
+        "1": "Anh yêu, em muốn mua một chiếc túi xách",
+        "2": "Bố của con, đến lúc phải hướng dẫn làm bài tập rồi",
+        "3": "Anh yêu, uống ít rượu thôi, bụng anh đã to ra rồi đấy",
+        "4": " Bố cũng vậy, suốt ngày làm linh tinh.",
+        "5": "Gần đây mẹ không biết sao, bắt đầu nói nhiều hơn.",
+        "6": "Con gái ngoan thì mọi thứ đều tốt, chỉ có điều là hay chạy lung tung.",
+        "7": "Chồng về mở cửa hàng tạp hóa cũng không tệ.",
+        "8": "Ngày tháng trôi qua một cách bình yên, ổn định.",
+        "9": "Bố thật sự quản lý căn tin này rất tốt!",
+        "10": "Hy vọng con gái có thể đậu vào một trường đại học tốt!"
+      },
+      "lead4": {
+        "1": "Em yêu, tiền tiêu vặt tháng này hết rồi",
+        "2": "Cơm khi nào xong vậy, đói muốn chết rồi",
+        "3": "Em yêu, tối nay anh đi uống rượu, cho anh ít tiền nhé",
+        "4": "Con gái yêu ơi, bài tập này thật là đau đầu quá.",
+        "5": "Dù sao tôi cũng tốt nghiệp trường 985, về mở cửa hàng tạp hóa nhỏ",
+        "6": "Vợ tôi thật tốt với tôi, chỉ là quản lý tiền bạc rất nghiêm ngặt.",
+        "7": "Bố đang suy nghĩ điều gì đó cả ngày nhỉ.",
+        "8": "Mẹ ơi, có thể gần đây lại đến giai đoạn mãn kinh rồi.",
+        "9": "Quầy bán hàng nhỏ này thực ra cũng khá có lời đấy.",
+        "10": "Vận hành thêm vài năm nữa để mua nhà lớn cho vợ!"
+      },
+      "lead5": {
+        "1": "Tôi không muốn học, chỉ muốn chơi",
+        "2": "Bố ơi, mua cho con một món đồ chơi mới đi.",
+        "3": "Bà ơi, cháu muốn ăn thịt kho rồi.",
+        "4": "Lần này tôi đã thi được 100 điểm",
+        "5": "Cái váy của chị gái đó đẹp quá",
+        "6": "Bố nói về bài tập thật là lắm lời quá.",
+        "7": "Ông ơi, dạo này lại bận rộn rồi",
+        "8": "Bà ngoại, cũng lắm lời như ba vậy, hừ",
+        "9": "Mình thích nhất là món cơm tám vị mẹ nấu!",
+        "10": "Ông già rồi mà sao vẫn còn hăng hái thế nhỉ"
+      },
+      "lookAround": "Ông chủ, tôi xem qua một chút đã",
+      "lookAround2": "Mang menu của chủ quán cho tôi xem",
+      "Chú thích↓↓↓↓↓↓ Quầy bán quà vặt khách nhân chưa mua được vật phẩm": "↓↓↓↓↓↓",
+      "guest_1": {
+        "1": "Chà, cửa hàng tệ quá, muốn gì cũng không có",
+        "2": "Giá sao lại đắt thế này",
+        "3": "Ông chủ này sao mà lạnh lùng với người ta thế nhỉ",
+        "4": "Giá này, làm ăn kiểu này",
+        "5": "Người này thờ ơ, làm ăn kiểu gì vậy?",
+        "6": "Cửa hàng này cũng cũ kỹ, không muốn vào đâu",
+        "7": "Chỗ này cũng không có thứ mình muốn",
+        "8": "Ông chủ đồ không ra gì, tranh cãi là sở trường của ông ấy",
+        "9": "Giá còn đắt hơn cửa hàng khác thì làm sao mua được chứ",
+        "10": "Chỉ có mấy món hàng này mà còn mở cửa hàng à"
+      },
+      "Chú thích↓↓↓↓↓↓ Quầy bán quà vặt khách nhân đã mua được vật phẩm": "↓↓↓↓↓↓",
+      "guest_2": {
+        "1": "Chất lượng tốt, giá cả phải chăng, thật sự tuyệt vời",
+        "2": "Đồ đạc khá đa dạng.",
+        "3": "Ông chủ có tâm, lần sau tôi sẽ lại đến",
+        "4": "Giá cũng khá rẻ",
+        "5": "Ông chủ rất nhiệt tình",
+        "6": "Cửa hàng này trang trí đẹp, lần sau tôi sẽ ghé lại.",
+        "7": "Mua được món đồ mình muốn rồi!",
+        "8": "Ông chủ thật thà, đồ vật cũng thật thà.",
+        "9": "Rẻ hơn nhiều so với các cửa hàng khác",
+        "10": "Có rất nhiều loại, nên muốn mua nhiều một chút."
+      },
+      "Chú thích↓↓↓↓↓↓ Nhà ăn khách nhân chưa mua được vật phẩm": "↓↓↓↓↓↓",
+      "guest_3": {
+        "1": "Không có món nào thích ăn",
+        "2": "Phục vụ quá chậm, tôi không đợi nữa",
+        "3": "Món này sao không có vị gì vậy?",
+        "4": "Xem đi xem lại thì chỉ có mấy món này thôi",
+        "5": "Không có lần sau nữa, sẽ không quay lại đâu",
+        "6": "Muốn ăn gì cũng không có, có thể cho đánh giá thấp được không?",
+        "7": "Làm sao lại có đầu bếp giỏi ở chỗ này được nhỉ",
+        "8": "Món này dở quá, mà giá còn đắt nữa?",
+        "9": "Lượng ít quá, chưa ăn no...",
+        "10": "Nhìn vào menu là biết phải chạy một chuyến rồi"
+      },
+      "Chú thích↓↓↓↓↓↓ Nhà ăn khách nhân đã mua được vật phẩm": "↓↓↓↓↓↓",
+      "guest_4": {
+        "1": "Hương vị thực sự tuyệt vời",
+        "2": "Món ăn lên nhanh thật, bắt đầu ăn thôi!",
+        "3": "Hương vị khá ổn, quan trọng là giá lại rẻ nữa.",
+        "4": "Loại rau khá nhiều, gọi thêm vài món nữa đi",
+        "5": "Hương vị khá ngon, lần sau rủ bạn bè cùng đến nhé",
+        "6": "Ăn được món mình muốn rồi!",
+        "7": "Đầu bếp ở chỗ nhỏ này thật sự nấu ăn rất ngon!",
+        "8": "Ông chủ hào phóng, món ăn ngon mà giá lại rẻ.",
+        "9": "Món này cho lượng cũng thật sự nhiều, ăn no căng luôn!",
+        "10": "Nhìn thấy menu này, tôi chỉ muốn gọi thêm vài món nữa"
+      }
+    },
+    "xxxxx": "********"
+  }
+}
